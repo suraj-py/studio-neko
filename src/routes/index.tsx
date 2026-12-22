@@ -39,7 +39,10 @@ export const Route = createFileRoute("/")({
       { name: "robots", content: "index, follow, max-image-preview:large" },
       { name: "geo.region", content: "IN-MH" },
       { name: "geo.placename", content: "Mumbai" },
-      { property: "og:title", content: "Website & Software Development Agency | Studio Neko" },
+      {
+        property: "og:title",
+        content: "Website & Software Development Agency | Studio Neko",
+      },
       {
         property: "og:description",
         content:
@@ -50,7 +53,10 @@ export const Route = createFileRoute("/")({
       { property: "og:site_name", content: "Studio Neko" },
       { property: "og:locale", content: "en_IN" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Website & Software Development Agency | Studio Neko" },
+      {
+        name: "twitter:title",
+        content: "Website & Software Development Agency | Studio Neko",
+      },
       {
         name: "twitter:description",
         content:
@@ -135,7 +141,11 @@ function HeroVisual() {
         <div className="text-2xl font-display font-bold">12,480</div>
         <div className="mt-3 flex items-end gap-1 h-12">
           {[40, 55, 38, 62, 70, 58, 80, 72, 90].map((h, i) => (
-            <div key={i} className="flex-1 rounded-sm bg-teal/70" style={{ height: `${h}%` }} />
+            <div
+              key={i}
+              className="flex-1 rounded-sm bg-teal/70"
+              style={{ height: `${h}%` }}
+            />
           ))}
         </div>
       </div>
@@ -146,12 +156,15 @@ function HeroVisual() {
           </div>
           <div>
             <div className="text-sm font-semibold">Order #1284</div>
-            <div className="text-xs text-muted-foreground">Delivered · ₹860</div>
+            <div className="text-xs text-muted-foreground">
+              Delivered · ₹860
+            </div>
           </div>
         </div>
       </div>
       <div className="absolute -bottom-6 right-6 rounded-full border border-border bg-card px-4 py-2 shadow-2xl text-xs flex items-center gap-2">
-        <span className="h-2 w-2 rounded-full bg-green-400 animate-pulse" /> Shipping today
+        <span className="h-2 w-2 rounded-full bg-green-400 animate-pulse" />{" "}
+        Shipping today
       </div>
     </div>
   );
@@ -159,7 +172,10 @@ function HeroVisual() {
 
 function Hero() {
   return (
-    <section id="top" className="relative pt-32 pb-20 sm:pt-40 sm:pb-28 overflow-hidden">
+    <section
+      id="top"
+      className="relative pt-32 pb-20 sm:pt-40 sm:pb-28 overflow-hidden"
+    >
       <div className="absolute inset-0 grid-bg opacity-30 [mask-image:radial-gradient(ellipse_at_top,black,transparent_70%)]" />
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8 grid lg:grid-cols-2 gap-12 items-center">
         <div className="reveal">
@@ -168,11 +184,12 @@ function Hero() {
             Now booking projects for Q3
           </div>
           <h1 className="mt-5 font-display text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.02] tracking-tight">
-            We build software that <span className="text-teal italic">grows</span> your business.
+            We build software that{" "}
+            <span className="text-teal italic">grows</span> your business.
           </h1>
           <p className="mt-6 text-lg text-muted-foreground max-w-xl">
-            Studio Neko is a Mumbai-based software agency building custom apps, websites, and
-            digital tools for businesses that want to grow.
+            Studio Neko is a Mumbai-based software agency building custom apps,
+            websites, and digital tools for businesses that want to grow.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
@@ -200,7 +217,9 @@ function Hero() {
                 className="flex items-center gap-2 rounded-xl border border-border bg-card/50 px-3 py-2.5"
               >
                 <Icon className="h-4 w-4 text-teal shrink-0" />
-                <span className="text-muted-foreground truncate">{label as string}</span>
+                <span className="text-muted-foreground truncate">
+                  {label as string}
+                </span>
               </div>
             ))}
           </div>
@@ -250,7 +269,8 @@ function Services() {
         <div className="reveal max-w-2xl">
           <SectionLabel>What We Build</SectionLabel>
           <h2 className="mt-4 font-display text-4xl sm:text-5xl font-bold tracking-tight">
-            Four ways we help <span className="text-teal">Mumbai businesses</span> grow.
+            Four ways we help{" "}
+            <span className="text-teal">Mumbai businesses</span> grow.
           </h2>
         </div>
         <div className="mt-14 grid sm:grid-cols-2 gap-5">
@@ -265,7 +285,9 @@ function Services() {
                   <Icon className="h-6 w-6" />
                 </div>
                 <h3 className="mt-6 text-xl font-semibold">{title}</h3>
-                <p className="mt-3 text-muted-foreground leading-relaxed">{desc}</p>
+                <p className="mt-3 text-muted-foreground leading-relaxed">
+                  {desc}
+                </p>
                 <div className="mt-6 inline-flex items-center gap-1 text-sm text-teal opacity-0 group-hover:opacity-100 transition">
                   Learn more <ArrowUpRight className="h-4 w-4" />
                 </div>
@@ -294,7 +316,8 @@ function Industries() {
           We know your industry.
         </h2>
         <p className="reveal mt-4 text-muted-foreground max-w-2xl mx-auto">
-          We've built for businesses across Mumbai — from Bandra to BKC to Navi Mumbai.
+          We've built for businesses across Mumbai — from Bandra to BKC to Navi
+          Mumbai.
         </p>
         <div className="reveal mt-10 flex flex-wrap justify-center gap-3">
           {items.map(([Icon, label]) => (
@@ -314,7 +337,11 @@ function Industries() {
 
 function Process() {
   const steps = [
-    { n: "01", t: "Discovery Call", d: "Free 30-min call to understand your business and goals." },
+    {
+      n: "01",
+      t: "Discovery Call",
+      d: "Free 30-min call to understand your business and goals.",
+    },
     {
       n: "02",
       t: "Proposal & Scope",
@@ -325,7 +352,11 @@ function Process() {
       t: "Design & Build",
       d: "Weekly updates and demos. You see progress every step of the way.",
     },
-    { n: "04", t: "Launch & Support", d: "We go live together and stay with you after launch." },
+    {
+      n: "04",
+      t: "Launch & Support",
+      d: "We go live together and stay with you after launch.",
+    },
   ];
   return (
     <section id="process" className="py-24 sm:py-32">
@@ -333,7 +364,8 @@ function Process() {
         <div className="reveal max-w-2xl">
           <SectionLabel>How We Work</SectionLabel>
           <h2 className="mt-4 font-display text-4xl sm:text-5xl font-bold tracking-tight">
-            Simple. Transparent. <span className="text-teal italic">No surprises.</span>
+            Simple. Transparent.{" "}
+            <span className="text-teal italic">No surprises.</span>
           </h2>
         </div>
         <div className="mt-16 grid md:grid-cols-4 gap-6 relative">
@@ -344,7 +376,9 @@ function Process() {
                 {s.n}
               </div>
               <h3 className="mt-5 text-lg font-semibold">{s.t}</h3>
-              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{s.d}</p>
+              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
+                {s.d}
+              </p>
             </div>
           ))}
         </div>
@@ -403,8 +437,9 @@ function Work() {
           </h2>
         </div>
         <p className="reveal mt-4 text-sm text-muted-foreground max-w-2xl">
-          These are concept builds we created to demonstrate our process and capability — not live
-          client projects (yet). Click any card to view the live demo.
+          These are concept builds we created to demonstrate our process and
+          capability — not live client projects (yet). Click any card to view
+          the live demo.
         </p>
         <div className="mt-10 grid md:grid-cols-3 gap-6">
           {projects.map((p) => (
@@ -428,8 +463,12 @@ function Work() {
                   Concept Build
                 </span>
               </div>
-              <h3 className="mt-5 text-lg font-semibold group-hover:text-teal transition">{p.t}</h3>
-              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{p.d}</p>
+              <h3 className="mt-5 text-lg font-semibold group-hover:text-teal transition">
+                {p.t}
+              </h3>
+              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
+                {p.d}
+              </p>
               <div className="mt-4 flex flex-wrap gap-2">
                 {p.tags.map((t) => (
                   <span key={t} className="text-xs text-teal/90 font-mono">
@@ -500,10 +539,12 @@ function Pricing() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="reveal text-center max-w-2xl mx-auto">
           <h2 className="font-display text-4xl sm:text-5xl font-bold tracking-tight">
-            Simple pricing. <span className="text-teal italic">No surprises.</span>
+            Simple pricing.{" "}
+            <span className="text-teal italic">No surprises.</span>
           </h2>
           <p className="mt-4 text-muted-foreground">
-            Fixed-price projects so you always know what you're paying before we start.
+            Fixed-price projects so you always know what you're paying before we
+            start.
           </p>
         </div>
         <div className="mt-14 grid md:grid-cols-3 gap-6 items-stretch">
@@ -522,7 +563,9 @@ function Pricing() {
               </h3>
               <div className="mt-4">
                 {t.startingFrom && (
-                  <p className="text-xs text-muted-foreground mb-1">{t.startingFrom}</p>
+                  <p className="text-xs text-muted-foreground mb-1">
+                    {t.startingFrom}
+                  </p>
                 )}
                 <div className="font-display text-4xl font-bold">{t.price}</div>
               </div>
@@ -545,7 +588,10 @@ function Pricing() {
         </div>
         <p className="reveal mt-10 text-center text-sm text-muted-foreground">
           Not sure which plan fits?{" "}
-          <a href="#contact" className="text-teal underline-offset-4 hover:underline">
+          <a
+            href="#contact"
+            className="text-teal underline-offset-4 hover:underline"
+          >
             Book a free call
           </a>{" "}
           and we'll figure it out together.
@@ -584,7 +630,8 @@ function Faq() {
         <div className="reveal text-center">
           <SectionLabel>FAQ</SectionLabel>
           <h2 className="mt-4 font-display text-4xl sm:text-5xl font-bold tracking-tight">
-            Frequently asked <span className="text-teal italic">questions.</span>
+            Frequently asked{" "}
+            <span className="text-teal italic">questions.</span>
           </h2>
         </div>
         <div className="mt-14 space-y-4">
@@ -594,7 +641,9 @@ function Faq() {
               className="reveal rounded-2xl border border-border bg-card p-6 sm:p-7"
             >
               <h3 className="font-semibold text-foreground">{item.q}</h3>
-              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{item.a}</p>
+              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
+                {item.a}
+              </p>
             </div>
           ))}
         </div>
@@ -615,20 +664,21 @@ function WhyStudioNeko() {
         </div>
         <div className="reveal mt-12 rounded-3xl border border-border bg-card p-8 sm:p-12 space-y-5 text-muted-foreground leading-relaxed">
           <p>
-            Studio Neko started with a simple frustration: most small businesses in Mumbai get
-            either overpriced agency fluff or unreliable freelancers who disappear mid-project. I
-            wanted to build something in between — senior-level engineering, honest pricing, and
-            someone who actually picks up the phone.
+            Studio Neko started with a simple frustration: most small businesses
+            in Mumbai get either overpriced agency fluff or unreliable
+            freelancers who disappear mid-project. I wanted to build something
+            in between — senior-level engineering, honest pricing, and someone
+            who actually picks up the phone.
           </p>
           <p>
-            I personally work on every project that comes through Studio Neko. No handoffs to junior
-            teams, no surprise scope creep, no jargon. You'll know exactly what's being built, when,
-            and why.
+            I personally work on every project that comes through Studio Neko.
+            No handoffs to junior teams, no surprise scope creep, no jargon.
+            You'll know exactly what's being built, when, and why.
           </p>
           <p>
-            We're currently onboarding our first cohort of Mumbai businesses — which means founding
-            clients get closer attention and more flexibility on scope than we'll be able to offer
-            once we scale up.
+            We're currently onboarding our first cohort of Mumbai businesses —
+            which means founding clients get closer attention and more
+            flexibility on scope than we'll be able to offer once we scale up.
           </p>
           <div className="pt-4 border-t border-border flex items-center gap-3">
             <div className="h-10 w-10 rounded-full bg-teal/15 grid place-items-center text-teal font-display font-bold">
@@ -636,7 +686,9 @@ function WhyStudioNeko() {
             </div>
             <div>
               <div className="font-semibold text-foreground text-sm">Suraj</div>
-              <div className="text-xs text-muted-foreground">Founder, Studio Neko</div>
+              <div className="text-xs text-muted-foreground">
+                Founder, Studio Neko
+              </div>
             </div>
           </div>
         </div>
@@ -676,11 +728,12 @@ function Contact() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="reveal max-w-3xl">
           <h2 className="font-display text-4xl sm:text-5xl font-bold tracking-tight">
-            Let's build something <span className="text-teal italic">great</span> together.
+            Let's build something{" "}
+            <span className="text-teal italic">great</span> together.
           </h2>
           <p className="mt-4 text-muted-foreground text-lg">
-            Book a free 30-minute discovery call — no commitment, no pressure. Just a conversation
-            about what you want to build.
+            Book a free 30-minute discovery call — no commitment, no pressure.
+            Just a conversation about what you want to build.
           </p>
         </div>
         <div className="mt-14 grid lg:grid-cols-5 gap-8">
@@ -690,8 +743,12 @@ function Contact() {
                 <div className="mx-auto h-14 w-14 rounded-full bg-teal/15 grid place-items-center text-teal">
                   <Check className="h-7 w-7" />
                 </div>
-                <h3 className="mt-5 font-display text-2xl font-bold">Got it. Talk soon.</h3>
-                <p className="mt-2 text-muted-foreground">We'll get back to you within 24 hours.</p>
+                <h3 className="mt-5 font-display text-2xl font-bold">
+                  Got it. Talk soon.
+                </h3>
+                <p className="mt-2 text-muted-foreground">
+                  We'll get back to you within 24 hours.
+                </p>
                 <button
                   onClick={() => setSent(false)}
                   className="mt-6 text-sm text-teal hover:underline"
@@ -709,13 +766,19 @@ function Contact() {
                   <Field label="Email" name="email" type="email" required />
                   <Field label="Phone (optional)" name="phone" type="tel" />
                 </div>
-                <Field label="What do you want to build?" name="message" textarea required />
+                <Field
+                  label="What do you want to build?"
+                  name="message"
+                  textarea
+                  required
+                />
                 <button
                   type="submit"
                   className="mt-2 inline-flex justify-center items-center gap-2 rounded-full bg-teal px-5 py-3.5 text-sm font-semibold text-teal-foreground hover:opacity-90 transition"
                   disabled={loading}
                 >
-                  {loading ? "Sending..." : "Send message"} <ArrowRight className="h-4 w-4" />
+                  {loading ? "Sending..." : "Send message"}{" "}
+                  <ArrowRight className="h-4 w-4" />
                 </button>
               </form>
             )}
@@ -739,7 +802,9 @@ function Contact() {
             ))}
             <div className="rounded-2xl border border-teal/30 bg-teal/5 p-5 text-sm">
               <div className="font-semibold text-teal">Response promise</div>
-              <div className="mt-1 text-muted-foreground">We respond within 24 hours.</div>
+              <div className="mt-1 text-muted-foreground">
+                We respond within 24 hours.
+              </div>
             </div>
           </aside>
         </div>
@@ -782,24 +847,29 @@ function Field({
 
 function SeoContent() {
   return (
-    <section id="about-seo" className="py-24 sm:py-32 border-t border-border/60">
+    <section
+      id="about-seo"
+      className="py-24 sm:py-32 border-t border-border/60"
+    >
       <div className="mx-auto max-w-4xl px-5 sm:px-8 space-y-6 text-muted-foreground leading-relaxed">
         <h2 className="font-display text-3xl sm:text-4xl font-bold text-foreground">
           Studio Neko — Website & Software Development, Mumbai
         </h2>
         <p>
-          Studio Neko is a boutique website and software development agency based in Mumbai, working
-          with businesses across India. We build custom websites, mobile apps, and business tools
-          for founders, small businesses, and growing brands — from pharmaceutical manufacturer
+          Studio Neko is a boutique website and software development agency
+          based in Mumbai, working with businesses across India. We build custom
+          websites, mobile apps, and business tools for founders, small
+          businesses, and growing brands — from pharmaceutical manufacturer
           sites to gym and fitness club platforms to interior design portfolios.
         </p>
         <p>
-          We specialize in fast, fixed-price delivery (2–8 weeks), transparent weekly updates, and
-          senior engineering on every project — no juniors hidden behind account managers. Whether
-          you need a WordPress site, a Shopify or custom ecommerce store, a React/React Native app,
-          or custom software, we bring the same craft and clarity to every build.
+          We specialize in fast, fixed-price delivery (2–8 weeks), transparent
+          weekly updates, and senior engineering on every project — no juniors
+          hidden behind account managers. Whether you need a WordPress site, a
+          Shopify or custom ecommerce store, a React/React Native app, or custom
+          software, we bring the same craft and clarity to every build.
         </p>
-        <p>Based in Mumbai, working with businesses across India.</p>
+        <p>Based in Mumbai, working with businesses across the world.</p>
       </div>
     </section>
   );
