@@ -181,7 +181,7 @@ function Hero() {
         <div className="reveal">
           <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-3 py-1 text-xs text-muted-foreground">
             <span className="h-1.5 w-1.5 rounded-full bg-teal" />
-            Now booking projects for Q3
+            Now booking new projects
           </div>
           <h1 className="mt-5 font-display text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.02] tracking-tight">
             We build software that{" "}
@@ -208,7 +208,7 @@ function Hero() {
           <div className="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
             {[
               [MapPin, "Based in Mumbai"],
-              [Zap, "4–8 Week Delivery"],
+              [Zap, "2–8 Week Delivery"],
               [MessageCircle, "Free Discovery Call"],
               [Lock, "Fixed Price Projects"],
             ].map(([Icon, label], i) => (
@@ -269,8 +269,8 @@ function Services() {
         <div className="reveal max-w-2xl">
           <SectionLabel>What We Build</SectionLabel>
           <h2 className="mt-4 font-display text-4xl sm:text-5xl font-bold tracking-tight">
-            Four ways we help{" "}
-            <span className="text-teal">Mumbai businesses</span> grow.
+            Four ways we help <span className="text-teal">your businesses</span>{" "}
+            grow.
           </h2>
         </div>
         <div className="mt-14 grid sm:grid-cols-2 gap-5">
@@ -315,10 +315,7 @@ function Industries() {
         <h2 className="reveal font-display text-4xl sm:text-5xl font-bold tracking-tight">
           We know your industry.
         </h2>
-        <p className="reveal mt-4 text-muted-foreground max-w-2xl mx-auto">
-          We've built for businesses across Mumbai — from Bandra to BKC to Navi
-          Mumbai.
-        </p>
+
         <div className="reveal mt-10 flex flex-wrap justify-center gap-3">
           {items.map(([Icon, label]) => (
             <div
